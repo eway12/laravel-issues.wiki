@@ -1,5 +1,5 @@
-# Welcome to the laravel-issues wiki!
-Here, we will see how to generate secret password in laravel controller. 
+# Welcome to the numbers to words wiki!
+Here, we will see how to convert any nos to words in laravel controller. 
 
 //=================================nos to words convertion ===================
 $ones = array(
